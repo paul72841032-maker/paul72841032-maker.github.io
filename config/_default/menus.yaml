@@ -4,6 +4,7 @@
   #   The weight parameter defines the order that the links will appear in.
 
 main:
+en:
   - name: Bio
     url: /
     weight: 10
@@ -23,5 +24,28 @@ main:
     url: projects/
     weight: 30
   - name: Courses
+    url: courses/
+    weight: 40
+
+ko:
+  - name: 홈
+    url: /ko/
+    weight: 10
+  - name: 종이
+    url: /#papers
+    weight: 11
+  - name: 대화
+    url: /#talks
+    weight: 12
+  - name: 소식
+    url: /#news
+    weight: 13
+  - name: 경력
+    url: experience/
+    weight: 20
+  - name: 프로젝트
+    url: projects/
+    weight: 30
+  - name: 코스
     url: courses/
     weight: 40
