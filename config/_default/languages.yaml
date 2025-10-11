@@ -3,16 +3,13 @@
 #   Documentation: https://docs.hugoblox.com/reference/language/
 
 # Default language
-defaultContentLanguage: en
-enableMultilingual: true
+en:
+  title: "My Academic CV"
+  weight: 1
 
-languages:
-  en:
-    title: "My Academic CV"
-    weight: 1
-  ko:
-    title: "나의 학술 이력서"
-    weight: 2
+ko:
+  title: "나의 학술 이력서"
+  weight: 2
   # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
   #contentDir: content/en
 

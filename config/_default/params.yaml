@@ -58,3 +58,8 @@ features:
     enable: false
   privacy_pack:
     enable: false
+
+siteDefaultLanguage: en
+themeColor: blue
+appearance:
+  mode: system
